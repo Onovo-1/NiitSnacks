@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS BACKGround</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+            font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            text-decoration: none;
+        }
+        body{
+            background-image: url('backgrnd.jpeg');
+            background-repeat: no-repeat;
+            background-position: center center;
+            background-size:cover;
+            background-attachment:fixed;
+        }
+        header{
+            background-image: linear-gradient(to bottom,rgb(0,0,0),rgb(5, 0, 28),rgba(113, 126, 182, 0.771));
+            width: 100%;
+            height: 90px;
+            display: flex;
+            justify-content:space-between;
+            align-items: center;
+            flex-direction: row;
+            z-index: 1500;
+        }
+        header nav{
+            color: white;
+            position: relative;
+            left: 10%;
+            width: 60%;
+            /* background-color: red; */
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: flex-end;
+        }
+        header nav .links{
+            margin-right: 14px;
+            font-weight: bold;
+        }
+        header a:link{
+            color: white;
+        }
+        /* :hover
+        :visited :active */
+        header a:hover{
+            color: gold;
+        }
+        nav button{
+            width: 120px;
+            height: 38px;
+            padding: 8px 12px;
+            display: flex;
+            font-weight: bold;
+            justify-content: center;
+            align-items: center;
+        }
+        #foreground{
+            background-color: rgba(0,0,0,0.75);
+            width: 100vw;
+            height: 400px;
+            position: absolute;
+            z-index: 300;
+        }
+        img.logo{
+            width: 100px;
+            height: 70px;
+            border-radius: 50%;
+        }
+        header h2{
+            color: white;
+        }
+        #contentbox{
+            background-color: rgba(255,255,255,0.6);
+            width: 86%;
+            margin-left: 7%; 
+            position: relative;
+            height: 400px;
+            z-index: 1000;
+        }
+
+            body {
+      position: relative;
+      height: 100%;
+    }
+
+    /* body {
+      background: #000;
+      font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+      font-size: 14px;
+      color: #fff;
+      margin: 0;
+      padding: 0;
+    } */
+
+    section.about{
+        width: 100%;
+        height: 370px;
+        background-color: black;
+        display: flex;
+        padding-top: 180px;
+        justify-content: space-around;
+        align-items: center; 
+    }
+
+    section.about .img-wrapper{
+        width: 40%;
+    }
+    .img-wrapper img:nth-child(1){
+        margin: 20px 0 20px 40px;
+        width: 370px;
+        height: 330px;
+    }
+    .img-wrapper img:nth-child(2){
+        width: 210px;
+        height: 170px;
+        opacity: 0.6;
+        position: relative;
+        top: -240px;
+        left: 150px;
+        
+    }
+    
+    section.about article{
+        width: 60%;
+        height: 350px;
+    }
+    section.about h2{
+        color: white;
+    }
+    section.about p{
+        color: white;
+        text-align: justify;
+        line-height: 1.0em;
+        margin-bottom: 10px;
+        margin-top: 15px;
+    }
+    
+    section.about button{
+        background: linear-gradient(rgb(5, 0, 28),rgba(113, 126, 182, 0.771));
+        width: 150px;
+        height: 38px;
+        color: white;
+        border: 0px;
+        border-radius: 5px;
+        font-weight: bold;
+        margin-top: 15px;
+    }
+
+    section.toppings{
+        width: 100%;
+        height: 350px;
+        background-image: linear-gradient(to bottom,rgba(0,0,0,0.9),rgba(5, 0, 28,0.7),rgba(113, 126, 182, 0.8));
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        padding: 80px 0px 80px 0px;
+    }
+     
+    section.toppings .cards{
+        width: 25%;
+        height: 280px;
+        background-color: white;
+        border: 1px white solid;
+        margin: 0px 20px 0px 20px;
+    }
+    section.toppings .cards img{
+        width: 97%;
+        margin-left: 1.5%;
+        height: 160px;
+        object-fit: cover;
+    }
+    section.toppings .cards h3{
+        text-align: center;
+    }
+    section.toppings .cards p{
+        text-align: center;
+    }
+
+    section.menu{
+        width: 100%;
+        background-color: rgba(0,0,0,0.9);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        padding-top: 40px;
+    }
+    section.menu h2{
+        color: white;
+    }
+    section.menu p{
+        text-align: center;
+        margin: 5px 3px 5px 3px;
+    }
+
+    section.menu .menu-box{
+        width: 100%;
+        height: 400px;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+    }
+    
+    .menu-box .cards{
+        width: 22%;
+        height: 300px;
+        background-color: black;
+        color: white;
+        box-shadow: 3px 5px 7px rgba(113, 126, 182, 0.7);
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+        position:relative;
+        overflow: hidden;
+        
+        visibility:hidden;
+        opacity: 0;
+        transform: translateY(100%);
+        animation: slideUp 2s ease forwards;
+        animation-delay: 1s;
+    }
+    .menu-box .cards:nth-child(1){
+          animation-delay: 0.6s;
+    }
+    .menu-box .cards:nth-child(2){
+          animation-delay: 1.6s;
+    }
+    .menu-box .cards:nth-child(3){
+          animation-delay: 2.6s;
+    }
+    .menu-box .cards:nth-child(4){
+          animation-delay: 3.6s;
+    }
+    @keyframes slideUp{
+        0%{
+            transform: trnaslateY(100%);
+            opacity: 0;
+            visibility: visible;
+        }
+        100%{
+            transform: translateY(0%);
+            opacity: 1;
+            visibility: visible;
+        }
+
+    }
+
+    img.menu_img{
+        width: 130px;
+        height: 130px;
+        border-radius: 50%;
+        margin-bottom: 10px;
+         box-shadow: 3px 5px 7px rgba(113, 126, 182, 0.7);
+        border: 3px solid rgba(113, 126, 182, 0.7);
+        
+        position: relative;
+        opacity: 0;
+        overflow: hidden;
+        visibility: hidden;
+        transform: translateX(100%);
+        animation: imgSlide 1s ease forwards;
+        animation-delay: 4.6s;
+    }
+
+    @keyframes imgSlide{
+        0%{
+            opacity: 0;
+            transform: translateX(100%);
+            visibility: visible;
+        }
+        100%{
+            opacity: 1;
+            transform: translateX(0%);
+            visibility: visible;
+        }
+
+    }
+    swiper-container {
+      width: 100%;
+      height: 100%;
+      margin-top: 10px;
+    }  
+    swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      background: #444;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    img.snacks_slide{
+        width: 100%;
+        height: 400px;
+        object-fit: cover;
+    } 
+    .caption{
+        text-align: center;
+        width: 100%;
+        z-index: 500;
+        color: white;
+        position:relative;
+        top: -150px;
+    }
+    .caption p{
+        width: 80%;
+        margin-left: 10%;
+    }
+    .swipe-foreground{
+        position: absolute;
+        width: 100%;
+        height: 400px;
+        background-color: rgb(0,0,0,0.6);
+    }
+
+    section.testimonials{
+        background-color: black;
+        width: 100%;
+        height: 450px;
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        color: white;
+    }
+     section.testimonials h2{
+        text-align: center;
+        margin-bottom: 20px;
+        position: relative;
+        top: -80px;
+     }
+    section.testimonials .cards{
+         width: 30%;
+         height: 200px;
+         background-image:linear-gradient(to bottom,rgb(0,0,0),rgb(5, 0, 28),rgba(113, 126, 182, 0.771));
+         margin-left: 35%;
+         color: white;
+         border: 1px solid ;
+         position: relative;
+         border-radius: 10px;
+         padding: 20px;
+         box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    section.testimonials .cards h4{
+        text-align: center;
+    }
+
+    section.testimonials .cards::before{
+        content: "";
+        position: absolute;
+        top: -15px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 0;
+        height: 0;
+        border-left: 15px solid transparent;
+        border-right: 15px solid transparent;
+        border-bottom: 15px solid rgb(113, 126, 182);
+        z-index: 1;
+        /* background-color:rgba(113, 126, 182, 0.7); */
+    }
+    section.testimonials .user-img{
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        object-fit: cover;
+        position: absolute;
+        top: -94px;
+        left: 50%;
+        transform: translateX(-50%);
+        border: 4px solid rgb(113, 126, 182);
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        z-index: 2;
+    }
+
+    section.newsletter{
+        width: 100%;
+        height:240px;
+        background-image: url("ice-cream-main-image.png");
+    }
+    section.newsletter .newsletterblock{
+       width: 100%;
+       height: 240px;
+       background: linear-gradient(to bottom,rgb(0,0,0),rgba(5, 0, 28,0.9),rgba(113, 126, 182, 0.9));
+    
+    }
+    .newsletterblock h2{
+        width: 100%;
+        text-align: center;
+        color: white;
+    }
+    .newsletterblock p{
+        text-align: center;
+        width: 60%;
+        margin-left: 20%;
+        color: white;
+    }
+    .newsletterblock form{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .newsletterblock input{
+        height: 40px;
+        border: 0px;
+        margin-top: 30px;
+        font-size: 1.0em;
+    }
+    input[type="email"]{
+        width: 40%;
+        height: 40px;
+        padding: 12px;
+        color: white;
+        border-bottom: 3px solid rgb(5, 0, 28);
+        
+        border-top: 3px solid rgb(5, 0, 28);
+        box-shadow: 4px 6px 8px rgb(5, 0, 28);
+        background-color:transparent /* rgba(113, 126, 182,0.8)*/; 
+    }
+    input[type="submit"]{
+         width: 150px;
+         text-align:center;
+         color: white;
+         background-color:rgb(5, 0, 28);
+         margin-left: 30px;
+         border: 7px;
+    }
+    section.inspired{
+        width: 100%;
+        padding: 20px;
+        background-color: rgba(0,0,0,0.75); 
+    }
+     section.inspired h2{ 
+        color: white;
+        text-align: center;
+     }
+     
+     section.inspired .inspired-block{
+             width: 80%;
+             margin-left: 10%;
+             display: flex;
+             flex-direction: row;
+              flex-wrap: nowrap;
+     }
+     .inspired-block img{
+        width: 200px;
+        height: 170px;
+     }
+
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+        <img src="Pics/IMG-20251113-WA0079.jpg" class="logo">
+        </div>
+        <nav>
+            <span class="links"><a href="#">Home</a></span>
+              <span class="links"><a href="#">About Us</a></span>
+              <span class="links"><a href="#">Menu</a></span>
+              <span class="links"><a href="#">Testimonials</a></span>
+              <span class="links"><a href="#">Contact Us</a></span>
+              <span class="links"><a href="#">F.A.Q</a></span>
+              <button>Buy Now &rarr;</button>
+        </nav>
+        <span class="title"></span>
+    </header>
+       <div id="foreground"></div>
+    <div id="contentbox">
+       <swiper-container class="mySwiper" navigation="true">
+    <swiper-slide>
+    <div class="img_caption">
+          <div class="swipe-foreground"></div>
+          <img class="snacks_slide" src="Pics/ice_cream_slide.jpeg" alt="ice cream">
+          <div class="caption">
+          <h2 class="caption_text">Delicious Ice Creams</h2>
+         <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Fugit nam cumque similique magnam ad voluptas officiis dolores error esse temporibus!</p>
+          </div>
+          </div></swiper-slide>
+    <swiper-slide><div class="img_caption">
+          <div class="swipe-foreground"></div>
+          <img class="snacks_slide" src="Pics/snacks_slide4.jpg" alt="snack_slide">
+          <div class="caption">
+          <h2 class="caption_text">Get Delicious Snacks</h2>
+         <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Fugit nam cumque similique magnam ad voluptas officiis dolores error esse temporibus!</p>
+          </div>
+          </div></swiper-slide>
+    <swiper-slide><div class="img_caption">
+          <div class="swipe-foreground"></div>
+          <img class="snacks_slide" src="Pics/donought.jpeg" alt="ice cream">
+          <div class="caption">
+          <h2 class="caption_text">Doughnuts</h2>
+         <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Fugit nam cumque similique magnam ad voluptas officiis dolores error esse temporibus!</p>
+          </div>
+          </div></swiper-slide>
+    <swiper-slide><div class="img_caption">
+          <div class="swipe-foreground"></div>
+          <img class="snacks_slide" src="Pics/milkshake.jpeg" alt="ice cream">
+          <div class="caption">
+          <h2 class="caption_text">Strawberry</h2>
+         <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Fugit nam cumque similique magnam ad voluptas officiis dolores error esse temporibus!</p>
+          </div>
+          </div></swiper-slide>
+    <swiper-slide><div class="img_caption">
+          <div class="swipe-foreground"></div>
+          <img class="snacks_slide" src="Pics/pie.jpeg" alt="ice cream">
+          <div class="caption">
+          <h2 class="caption_text">PIE</h2>
+         <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Fugit nam cumque similique magnam ad voluptas officiis dolores error esse temporibus!</p>
+          </div>
+          </div></swiper-slide>
+    <swiper-slide><div class="img_caption">
+          <div class="swipe-foreground"></div>
+          <img class="snacks_slide" src="Pics/ice_cream_slide.jpeg" alt="ice cream">
+          <div class="caption">
+          <h2 class="caption_text">Delicious Ice Creams</h2>
+         <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Fugit nam cumque similique magnam ad voluptas officiis dolores error esse temporibus!</p>
+          </div>
+          </div></swiper-slide>
+    <swiper-slide><div class="img_caption">
+          <div class="swipe-foreground"></div>
+          <img class="snacks_slide" src="Pics/ice_cream_3.jpg" alt="ice cream">
+          <div class="caption">
+          <h2 class="caption_text">ICE CREAM(3)</h2>
+         <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Fugit nam cumque similique magnam ad voluptas officiis dolores error esse temporibus!</p>
+          </div>
+          </div></swiper-slide>
+  </swiper-container>
+  </div>
+  <section class="about">
+    <div class="img-wrapper">
+    <img src="Pics/about_img.png" class="about-img">
+    <img src="Pics/snacks_logo.png" class="img_top">
+    </div>
+    <article>
+        <h2>ABOUT US</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem voluptate reiciendis quo <br>deserunt deleniti. Consectetur, amet delectus magni deleniti accusamus harum qui cupiditate<br> vitae sapiente officiis nostrum deserunt, voluptatum aliquid natus.<br> Fuga, molestiae dolor, quia cupiditate corporis optio debitis <br>ad nihil sint impedit odio at,assumenda animi ab ratione voluptate.</p>
+        <button>READ MORE &rarr;</button>
+    </article>
+  </section>
+  <section class="toppings">
+    <div class="cards">
+        <img class="product_img" src="Pics/shawarma.jpeg">
+        <h3>Product Name</h3>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicingelit. Fugit soluta sapiente dignissimos consequuntur vel, earum pers</p>
+    </div>
+     <div class="cards">
+        <img class="product_img" src="Pics/milkshake.jpeg">
+        <h3>Product Name</h3>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicingelit. Fugit soluta sapiente dignissimos consequuntur vel, earum pers</p>
+    </div>
+     <div class="cards">
+        <img class="product_img" src="Pics/ice_cream_3.jpg">
+        <h3>Product Name</h3>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicingelit. Fugit soluta sapiente dignissimos consequuntur vel, earum pers</p>
+    </div>
+  </section>
+  <section class="menu">
+    <h2>Our Menu</h2>
+    <div class="menu-box">
+    <div class="cards">
+        <img src="Pics/shawama3.jpeg" class="menu_img">
+        <h3>Shawarma</h3>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Cupiditate ratione corrupti ad veritatis? Maxime deserunt sint, quaerat nobis laudantium odit!</p>
+    </div>
+    <div class="cards">
+        <img src="Pics/ice_cream_menu.jpeg" class="menu_img">
+        <h3>Ice Cream</h3>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Cupiditate ratione corrupti ad veritatis? Maxime deserunt sint, quaerat nobis laudantium odit!</p>
+    </div>
+    <div class="cards">
+        <img src="Pics/pie.jpeg" class="menu_img">
+        <h3>Pie</h3>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Cupiditate ratione corrupti ad veritatis? Maxime deserunt sint, quaerat nobis laudantium odit!</p>
+    </div>
+    <div class="cards">
+        <img src="Pics/backgrnd.jpeg" class="menu_img">
+        <h3>Ice Cream Bowl</h3>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Cupiditate ratione corrupti ad veritatis? Maxime deserunt sint, quaerat nobis laudantium odit!</p>
+    </div>
+    </div>
+  </section>
+  <section class="testimonials">
+  <h2>Our Testimonials</h2>
+  <div class="cards">
+    <img src="Pics/images - 2025-11-11T083349.642.jpeg" class="user-img">
+    <h4 class="user-name">John Doe</h4>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Itaque sunt cum debitis, quia quod repudiandae ullam vero provident architecto facilis nihil ipsa voluptatum, corporis quo inventore! Repudiandae hic sint illo rerum! Consectetur veritatis, quos dolor quaerat et magni rem vitae.</p>
+  </div>    
+  </section>
+  <section class="newsletter">
+<div class="newsletterblock">
+  <h2>NEWSLETTER</h2>
+  <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Maxime iusto perspiciatis, nulla impedit praesentium sapiente possimus sunt ratione, esse doloribus est a quia delectus totam vero quod reprehenderit aspernatur porro.</p>
+  <form>
+  <input type="email" name="email" placeholder="Enter Your Email"><input type="submit" name="submit" value="submit">
+  </form>
+  </div>
+  </section>
+  <section class="inspired">
+   <h2>GET INSPIRED</h2>
+   <div class="inspired-block">
+   <img src="Pics/inspire1.jpeg">
+   <img src="Pics/inspire2.jpeg">
+   <img src="Pics/inspire3.jpeg">
+   <img src="Pics/inspire4.jpeg">
+   <img src="Pics/inspire5.jpeg">
+    <img src="Pics/inspire6.jpeg">
+    <img src="Pics/inspire7.jpeg">
+    <img src="Pics/inspire8.jpeg">
+    </div>
+  </section>
+  <footer>
+    <div class="block1">
+        <div class=""></div>
+    </div>
+  </footer>
+      <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-element-bundle.min.js"></script>
+</body>
+</html>
